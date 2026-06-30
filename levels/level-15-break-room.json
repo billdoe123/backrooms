@@ -1,0 +1,36 @@
+{
+  "name": "THE BREAK ROOM",
+  "tag": "LEVEL 15 — THE BREAK ROOM",
+  "introText": "Someone left the coffee on. It's still warm — that means something was here recently. Two of them, based on the sound. The vent key is on the third table from the east wall.",
+  "objective": "Grab the vent key, reach the vent.",
+  "grid": [
+    "############################",
+    "############################",
+    "#..............................#",
+    "#.C..C...C..C...C..C...C..C.#",
+    "#.C..C...C..C...C..C...C..C.#",
+    "#.C..C...C..C...C..C...K..C.#",
+    "#.C..C...C..C...C..C...C..C.#",
+    "#.C..C...C..C...C..C...C..C.#",
+    "#..............................#",
+    "#..............................#",
+    "#.C..C...C..C...C..C...C..C.#",
+    "#.C..C...C..C...C..C...C..C.#",
+    "#.C..C...C..C...C..C...C..C.#",
+    "#..............................#",
+    "#.................D.............#",
+    "############################",
+    "############################"
+  ],
+  "startTile": {"x": 4, "y": 14},
+  "exitTile": {"x": 20, "y": 2},
+  "mechanics": "keys",
+  "keysNeeded": 1,
+  "ambientLabel": "BREAK ROOM",
+  "palette": "lobby",
+  "footstepSound": "footstep_default",
+  "monsters": [
+    {"type": "hunter", "gx": 10, "gy": 9, "roamRadius": 12},
+    {"type": "hunter", "gx": 20, "gy": 9, "roamRadius": 12}
+  ]
+}
